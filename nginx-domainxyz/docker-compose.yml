@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  nginx-web:
+    image: nginx:latest
+    container_name: nginx-taropost
+    ports:
+      - "127.0.0.1:8080:80"
+    networks:
+      - app-net
+    volumes:
+      - ./www:/usr/share/nginx/html
+    restart: always
+
+networks:
+  app-net:
+   external: true	

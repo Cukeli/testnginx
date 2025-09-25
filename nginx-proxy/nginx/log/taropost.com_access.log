@@ -1,0 +1,6 @@
+192.168.1.242 - - [25/Sep/2025:03:13:20 +0000] "GET / HTTP/1.1" 200 171 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/143.0"
+192.168.1.242 - - [25/Sep/2025:03:13:21 +0000] "GET /favicon.ico HTTP/1.1" 404 153 "http://duotower1.duckdns.org:81/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/143.0"
+192.168.1.242 - - [25/Sep/2025:04:09:31 +0000] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/143.0"
+192.168.1.242 - - [25/Sep/2025:04:16:52 +0000] "GET / HTTP/1.1" 304 0 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/143.0"
+192.168.1.242 - - [25/Sep/2025:04:18:42 +0000] "GET / HTTP/1.1" 200 171 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/143.0"
+192.168.1.242 - - [25/Sep/2025:04:18:42 +0000] "GET /favicon.ico HTTP/1.1" 404 153 "http://www.duotower1.duckdns.org:81/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:143.0) Gecko/20100101 Firefox/143.0"
